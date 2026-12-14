@@ -1,0 +1,9 @@
+Component,Reference,Specification,Quantity
+LDR,LDR1,Photoresistor,1
+NPN transistor,Q1,BC547,1
+Resistor,R1,50 kOhm,1
+Resistor,R2,500 Ohm,1
+LED,D1,Blue in reference,1
+Battery,B1,9 V,1
+Breadboard,,Solderless,1
+Jumper wires,,As required,As required
